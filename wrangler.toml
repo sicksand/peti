@@ -1,0 +1,24 @@
+name = "peti-mcp"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "PETI_BLOBS"
+bucket_name = "peti-blobs"
+
+[[d1_databases]]
+binding = "PETI_DB"
+database_name = "peti-db"
+database_id = "b1650fb9-276d-4440-ae29-d62d92783125"
+
+[vars]
+BASE_URL = "https://peti.sanasini.link"
+FREE_QUOTA_BYTES = "1073741824"
+FREE_RETENTION_DAYS = "7"
+FREE_MAX_OBJECT_BYTES = "26214400"
+MAIL_FROM = "peti <hello@peti.sanasini.link>"
+MAIL_REPLY = "shafiq@sanasini.link"
+
+[triggers]
+crons = ["17 3 * * *", "0 2 * * *"]
