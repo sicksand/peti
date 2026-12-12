@@ -1,0 +1,21 @@
+# Sensitive / secrets
+.admin_key
+.admin_pw
+.test_token
+.wrangler/cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+node_modules/
